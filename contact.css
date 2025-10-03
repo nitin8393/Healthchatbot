@@ -1,0 +1,116 @@
+:root {
+  --primary-color: #2d7d6f;
+  --secondary-color: #a0e7d3;
+  --background-color: #c7f3e8;
+  --text-color: #1d3f34;
+  --button-bg: #2d7d6f;
+  --button-hover-bg: #245f53;
+  --button-text: white;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+header {
+  background: linear-gradient(90deg, var(--primary-color), #1b4e44);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--secondary-color);
+  transform: scale(1.1);
+}
+
+.contact-section {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-text {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.contact-text h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.contact-text p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 40px 40px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+.btn-submit {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .contact-form {
+    padding: 0 20px 30px;
+  }
+}

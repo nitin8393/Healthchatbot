@@ -1,0 +1,108 @@
+:root {
+  --primary-color: #2d7d6f;
+  --secondary-color: #a0e7d3;
+  --background-color: #c7f3e8;
+  --text-color: #1d3f34;
+  --button-bg: #2d7d6f;
+  --button-hover-bg: #245f53;
+  --button-text: white;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+header {
+  background: linear-gradient(90deg, var(--primary-color), #1b4e44);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--secondary-color);
+  transform: scale(1.1);
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 80px;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.features-list {
+  list-style: none;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.btn-start {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-start:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.05);
+}
+
+.hero-image img {
+  max-width: 300px;
+}
+
+.caption {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    margin-top: 30px;
+  }
+}

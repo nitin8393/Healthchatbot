@@ -1,0 +1,108 @@
+:root {
+  --primary-color: #2d7d6f;
+  --secondary-color: #a0e7d3;
+  --background-color: #c7f3e8;
+  --text-color: #1d3f34;
+  --button-bg: #2d7d6f;
+  --button-hover-bg: #245f53;
+  --button-text: white;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+header {
+  background: linear-gradient(90deg, var(--primary-color), #1b4e44);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--secondary-color);
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.start-button {
+  background-color: var(--button-bg);
+  color: white; /* text color white */
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  text-decoration: none;  /* underline hataane ke liye */
+}
+
+
+.btn-start:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.05);
+}
+
+.hero-image img {
+  max-width: 300px;
+}
+
+.caption {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    margin-top: 30px;
+  }
+}
